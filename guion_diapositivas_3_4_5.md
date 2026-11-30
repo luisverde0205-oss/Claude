@@ -10,11 +10,15 @@ Basado en las paginas 2, 3 y 4 del libro (Echlin, Handbook of Sample Preparation
 
 **Que decir:**
 
-**Por que es importante este tema (para abrir):**
+**Por que es importante todo nuestro tema (para abrir la exposicion):**
 
-> Antes de hablar de como se prepara una muestra, hay que entender algo basico: el microscopio solo puede mostrarnos lo que le damos. Si la muestra se recolecta mal, se dana en el camino o no representa al material original, no importa que tan bueno sea el microscopio: los resultados van a estar mal.
+> El microscopio electronico de barrido es una herramienta muy poderosa, pero solo puede mostrarnos lo que le damos. Si la muestra se recolecta mal, se dana, se ensucia o no representa al material original, no importa que tan bueno sea el equipo: la imagen y el analisis van a estar mal. Por eso la calidad del resultado empieza mucho antes de encender el microscopio.
 >
-> Por eso la recoleccion y la seleccion son el primer paso. Aqui decidimos que pedazo vamos a estudiar, como lo vamos a cuidar y que forma y tamano debe tener para que entre y se pueda examinar en el microscopio electronico de barrido. Una buena recoleccion nos ahorra errores y tiempo en todo lo que viene despues.
+> Hoy vamos a recorrer todo ese camino. Primero, como recolectar y elegir la muestra para que conserve su estado natural. Despues, como es la camara del microscopio, la distancia de trabajo y por que el tamano de la muestra si importa, porque de eso depende que entre al equipo y que obtengamos buena resolucion. Luego veremos las condiciones de operacion, la trazabilidad, que nos permite saber de donde viene cada muestra y que se le hizo, y la infraestructura del laboratorio.
+>
+> Finalmente, las herramientas: con que se sujeta, se limpia y se monta la muestra, los materiales conductores que evitan que se cargue electricamente, el kit personal de cada usuario y como se guardan las muestras para protegerlas del polvo y la humedad.
+>
+> En resumen, preparar bien una muestra es lo que hace que los resultados sean confiables, que no se dane el equipo y que no perdamos tiempo repitiendo el trabajo.
 
 **Despues continua con:**
 
